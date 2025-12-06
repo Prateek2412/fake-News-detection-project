@@ -95,8 +95,7 @@ python training.py
 Step 5: Run the Web App
 streamlit run app.py
 
-Open in browser:
-http://localhost:8501
+
 
 
 
@@ -129,10 +128,5 @@ Use Deep Learning (LSTM, BERT)
 Add LLM-based explanation  
 Build a Browser Extension  
 
-Author:
-Girija Singhal  
-Artificial Intelligence & Full Stack Developer  
-Email: girijasinghal1607@gmail.com  
-GitHub: (https://github.com/girija1607)  
 
 
